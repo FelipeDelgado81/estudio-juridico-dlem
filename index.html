@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DLEM — Denisse Lermanda y Evelyn Maldonado. Estudio Jurídico en Concepción y Santiago. Familia, civil, migración y Juzgado de Policía Local. Asesorías online con informe y cotización.">
+<title>DLEM | Estudio Jurídico — Denisse Lermanda & Evelyn Maldonado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#171717;--cream:#f4ecdf;--paper:#fbf8f2;--gold:#c8a466;--gold2:#9e7b42;--line:#dfd3c2;--muted:#6d675f;--white:#fffdfa;--wa:#25d366;--waDark:#1eb85a;--shadow:0 18px 40px rgba(35,28,18,.10)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Montserrat,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,92%);margin:auto}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.05;margin:0}
+p{margin:0}
+.section{padding:88px 0}
+.section.alt{background:var(--cream)}
+.sectionHead{max-width:680px;margin:0 auto 44px;text-align:center}
+.sectionHead h2{font-size:clamp(38px,5vw,52px);margin:12px 0 14px}
+.sectionHead p{color:var(--muted);font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--ink);padding:14px 24px;text-decoration:none;color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.22s;cursor:pointer;background:none}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.dark{background:var(--ink);color:#fff}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn svg{width:16px;height:16px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(251,248,242,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:52px;height:52px;object-fit:contain}
+.brand span{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:700;letter-spacing:.08em}
+.links{display:flex;gap:26px;align-items:center;list-style:none;margin:0;padding:0}
+.links a{font-size:11px;text-decoration:none;color:var(--ink);font-weight:600;letter-spacing:.12em;text-transform:uppercase;position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .25s}
+.links a:hover::after{width:100%}
+.navCta{display:flex;align-items:center;gap:12px}
+.hamburger{display:none;width:44px;height:44px;border:1px solid var(--line);background:var(--white);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.hamburger span{display:block;width:20px;height:2px;background:var(--ink);transition:.25s}
+.hero{padding:88px 0 80px;background:linear-gradient(135deg,var(--cream),#fffdf9 62%);border-bottom:1px solid var(--line);overflow:hidden}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(52px,6.6vw,84px);line-height:.92;margin:18px 0 26px;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{max-width:600px;color:var(--muted);font-size:16px}
+.hero p strong{color:var(--ink);font-weight:600}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:38px;padding-top:26px;border-top:1px solid var(--line)}
+.trust li{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--muted);list-style:none;margin:0}
+.trust svg{width:17px;height:17px;color:var(--gold2);flex:none}
+.heroArt{position:relative;display:flex;align-items:center;justify-content:center}
+.heroArt::before{content:"";position:absolute;width:min(430px,88%);aspect-ratio:1;border:1px solid var(--gold);border-radius:50%;opacity:.5;animation:spin 46s linear infinite}
+.heroArt::after{content:"";position:absolute;width:min(510px,100%);aspect-ratio:1;border:1px dashed var(--line);border-radius:50%;opacity:.6}
+@keyframes spin{to{transform:rotate(360deg)}}
+.heroLogo{position:relative;z-index:1;width:min(330px,74%);filter:drop-shadow(0 24px 40px rgba(35,28,18,.14))}
+.badge{position:absolute;z-index:2;background:var(--ink);color:#fff;padding:14px 18px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:9px;box-shadow:var(--shadow)}
+.badge svg{width:15px;height:15px;color:var(--gold)}
+.badge.b1{top:6%;left:-4%}
+.badge.b2{bottom:8%;right:-4%;background:var(--white);color:var(--ink);border:1px solid var(--line)}
+.strip{background:var(--ink);color:#fff}
+.stripIn{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:26px 0}
+.stripItem{display:flex;align-items:center;gap:14px;justify-content:center;text-align:left}
+.stripItem svg{width:22px;height:22px;color:var(--gold);flex:none}
+.stripItem strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.stripItem span{font-size:12px;color:#cfc8bc;word-break:break-all}
+.serviceGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--gold);padding:30px 26px;display:flex;flex-direction:column;transition:.25s;position:relative}
+.service:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.service .icon{width:50px;height:50px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold2);margin-bottom:20px}
+.service .icon svg{width:22px;height:22px}
+.service h3{font-size:30px;margin-bottom:4px}
+.service p{font-size:12px;color:var(--muted);margin-bottom:16px}
+.service .list{margin:0;padding:0;list-style:none;border-top:1px solid #ece3d7}
+.service .list li{padding:9px 0;border-bottom:1px solid #f1e9dc;font-size:13px;display:flex;gap:10px;align-items:flex-start}
+.service .list li::before{content:"—";color:var(--gold2);flex:none}
+.service .list li:last-child{border-bottom:0}
+.price{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.priceBox{background:var(--white);border:1px solid var(--line);padding:30px 24px;text-align:center;position:relative;transition:.25s}
+.priceBox:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.priceBox .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;font-size:9px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:6px 14px;white-space:nowrap}
+.priceBox strong{display:block;font-family:'Cormorant Garamond',serif;font-size:36px;margin:6px 0 2px}
+.priceBox span{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.priceBox p{font-size:12px;color:var(--muted);margin-top:14px}
+.priceBox.hot{background:var(--ink);border-color:var(--ink);color:#fff}
+.priceBox.hot span{color:#cfc8bc}
+.priceBox.hot p{color:#cfc8bc}
+.priceBox.hot strong{color:var(--gold)}
+.note{margin-top:26px;padding:18px 22px;border-left:3px solid var(--gold);background:#fff9ef;color:#544c41;font-size:13px;display:flex;gap:12px;align-items:flex-start}
+.note svg{width:18px;height:18px;color:var(--gold2);flex:none;margin-top:2px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+.step{background:var(--white);border:1px solid var(--line);padding:34px 28px;position:relative}
+.step .num{font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;color:var(--gold);opacity:.35;position:absolute;top:18px;right:22px}
+.step .icon{width:46px;height:46px;background:var(--cream);border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold2);margin-bottom:18px}
+.step .icon svg{width:20px;height:20px}
+.step h3{font-size:27px;margin-bottom:10px}
+.step p{font-size:13px;color:var(--muted)}
+.aboutGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.aboutText .sectionHead{text-align:left;margin:0 0 26px}
+.aboutText .sectionHead h2{font-size:clamp(36px,4.6vw,50px)}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.value{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.75);border:1px solid var(--line);padding:16px 18px}
+.value svg{width:18px;height:18px;color:var(--gold2);flex:none;margin-top:2px}
+.value strong{display:block;font-size:13px}
+.value span{font-size:12px;color:var(--muted)}
+.aboutCards{display:grid;gap:20px}
+.abogada{background:var(--ink);color:#fff;padding:30px;display:flex;gap:20px;align-items:center;border:1px solid #2c2a27;transition:.25s}
+.abogada:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.avatar{width:78px;height:78px;flex:none;border-radius:50%;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:30px;color:var(--gold);background:rgba(200,164,102,.08)}
+.abogada h3{font-size:26px}
+.abogada .rol{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;display:block;margin:2px 0 10px}
+.abogada p{font-size:12.5px;color:#d7d1c7;margin:0}
+.faq{max-width:760px;margin:0 auto}
+details{background:var(--white);border:1px solid var(--line);margin-bottom:12px;transition:.25s}
+details[open]{border-color:var(--gold)}
+summary{list-style:none;cursor:pointer;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary .plus{width:28px;height:28px;flex:none;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold2);transition:transform .25s;font-family:Montserrat,sans-serif;font-weight:400}
+details[open] summary .plus{transform:rotate(45deg)}
+details .fa{color:var(--muted)}
+details .fa p{padding:0 24px 22px;font-size:14px}
+.contact{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;border:1px solid var(--line);background:var(--ink);color:#fff;overflow:hidden}
+.contactPanel{padding:52px 48px}
+.contactPanel .eyebrow{color:var(--gold)}
+.contactPanel h2{font-size:clamp(36px,4.4vw,48px);margin:10px 0 14px}
+.contactPanel>p{color:#cfc8bc;font-size:14.5px}
+.contactList{list-style:none;padding:0;margin:28px 0 30px}
+.contactList li{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid #3b3936;font-size:14px}
+.contactList li:last-child{border-bottom:0}
+.contactList svg{width:18px;height:18px;color:var(--gold);flex:none}
+.contactList a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(200,164,102,.4);transition:.2s}
+.contactList a:hover{color:var(--gold)}
+.contactCard{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:16px;background:linear-gradient(160deg,var(--cream),var(--white));border-left:1px solid var(--line);padding:48px 32px}
+.contactCard img{width:min(210px,70%);object-fit:contain}
+.contactCard .rule{width:64px;height:2px;background:var(--gold)}
+.contactCard p{font-family:'Cormorant Garamond',serif;font-size:25px;font-style:italic;color:var(--gold2)}
+.contactCard .hours{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.waFloat{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(37,211,102,.45);transition:.25s}
+.waFloat:hover{transform:translateY(-4px) scale(1.05);background:var(--waDark)}
+.waFloat svg{width:30px;height:30px}
+.footer{padding:34px 0;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+.footerin{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footerin .brand span{font-size:20px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.heroArt::before{animation:none}}
+@media(max-width:980px){
+.links{position:fixed;inset:76px 0 auto 0;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0;padding:10px 5%;display:none}
+.links.open{display:flex}
+.links li{width:100%}
+.links a{display:block;padding:14px 0;border-bottom:1px solid #f1e9dc;width:100%}
+.links a::after{display:none}
+.hamburger{display:flex}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.serviceGrid{grid-template-columns:repeat(2,1fr)}
+.aboutGrid{grid-template-columns:1fr}
+.contact{grid-template-columns:1fr}
+.contactCard{border-left:0;border-top:1px solid var(--line)}
+.hero{padding-top:56px}
+}
+@media(max-width:760px){
+.section{padding:64px 0}
+.heroGrid{grid-template-columns:1fr;gap:44px}
+.heroLogo{order:1}
+.heroText{order:2}
+.heroArt::before{width:min(340px,90%)}
+.heroArt::after{width:min(400px,104%)}
+.heroLogo{width:min(240px,66%)}
+.badge.b1{left:0}
+.badge.b2{right:0}
+.stripIn{grid-template-columns:1fr;gap:16px}
+.stripItem{justify-content:flex-start}
+.serviceGrid{grid-template-columns:1fr}
+.price{grid-template-columns:1fr 1fr;gap:12px}
+.steps{grid-template-columns:1fr}
+.values{grid-template-columns:1fr}
+.contactPanel{padding:36px 26px}
+.trust{gap:14px}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap navin">
+    <a class="brand" href="#inicio"><img src="assets/logo.png" alt="Logo DLEM"><span>DLEM</span></a>
+    <ul class="links" id="menu">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#asesorias">Asesorías</a></li>
+      <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+      <li><a href="#nosotras">Nosotras</a></li>
+      <li><a href="#faq">Preguntas</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <div class="navCta">
+      <a class="btn dark" href="https://wa.me/56948628818" target="_blank" rel="noopener">Agendar asesoría</a>
+      <button class="hamburger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="hero">
+    <div class="wrap heroGrid">
+      <div class="heroText">
+        <div class="eyebrow">Estudio Jurídico · Concepción — Santiago</div>
+        <h1>Tu tranquilidad,<br><em>nuestra prioridad.</em></h1>
+        <p>Somos <strong>Denisse Lermanda</strong> y <strong>Evelyn Maldonado</strong>. Representamos tus intereses en materias de <strong>familia, civil, migración y Juzgado de Policía Local</strong> con sensibilidad, cercanía y rigor profesional.</p>
+        <div class="actions">
+          <a class="btn dark" href="https://wa.me/56948628818" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.5-.6c.1-.2.2-.3.3-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7a13 13 0 0 0 5 4.2c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Agendar por WhatsApp</a>
+          <a class="btn" href="#servicios">Ver servicios</a>
+        </div>
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M10 9l6 3-6 3z"/></svg>Asesorías online por Zoom o Meet</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Concepción — Santiago</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>Seguimiento por WhatsApp</li>
+        </ul>
+      </div>
+      <div class="heroArt">
+        <img class="heroLogo" src="assets/logo.png" alt="DLEM — Denisse Lermanda y Evelyn Maldonado">
+        <div class="badge b1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8L12 2z"/></svg>Experiencia cercana</div>
+        <div class="badge b2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="10"/></svg>Atención rápida</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap stripIn">
+      <div class="stripItem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><div><strong>WhatsApp 1</strong><span><a href="https://wa.me/56932968038" style="color:#fff">+56 9 3296 8038</a></span></div></div>
+      <div class="stripItem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><div><strong>WhatsApp 2</strong><span><a href="https://wa.me/56948628818" style="color:#fff">+56 9 4862 8818</a></span></div></div>
+      <div class="stripItem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg><div><strong>Email</strong><span><a href="mailto:evelynmaldonado.abogada@gmail.com" style="color:#fff">evelynmaldonado.abogada@gmail.com</a></span></div></div>
+    </div>
+  </section>
+
+  <section id="servicios" class="section">
+    <div class="wrap">
+      <div class="sectionHead reveal">
+        <div class="eyebrow">Áreas de práctica</div>
+        <h2>Soluciones jurídicas con una mirada cercana.</h2>
+        <p>Atendemos tus materias de principio a fin: análisis, asesoría, gestión de documentos y representación judicial cuando la necesites.</p>
+      </div>
+      <div class="serviceGrid">
+        <article class="service reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18"/><path d="M7 7h10"/><path d="M7 12h10"/><path d="M7 17h6"/></svg></div>
+          <h3>Familia</h3>
+          <p>Protección y bienestar de tu núcleo familiar.</p>
+          <ul class="list"><li>Pensiones de alimentos</li><li>Contestación de demandas</li><li>Apremios por no pago de pensión</li><li>Solicitudes de oficios a AFP</li><li>Relación directa y regular</li><li>Apremios por incumplimiento de régimen</li></ul>
+        </article>
+        <article class="service reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><path d="M3 6h.01"/><path d="M3 12h.01"/><path d="M3 18h.01"/></svg></div>
+          <h3>Civil</h3>
+          <p>Resguardo de tu patrimonio y tus derechos.</p>
+          <ul class="list"><li>Prescripción extintiva</li><li>Posesiones efectivas</li><li>Testamentos</li><li>Estudios de títulos</li><li>Cambios de nombres</li><li>Procedimiento monitorio</li><li>Cesión de derechos</li></ul>
+        </article>
+        <article class="service reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-4.6-7-11a7 7 0 0 1 14 0c0 6.4-7 11-7 11z"/><path d="M9 10l2 2 4-4"/></svg></div>
+          <h3>Migración</h3>
+          <p>Regulariza tu situación y tramita tus visas.</p>
+          <ul class="list"><li>Regularización de situación migratoria</li><li>Tramitación de visas chilenas para extranjeros</li><li>Solicitudes para dejar sin efecto órdenes de expulsión</li><li>Impugnación de rechazos de visa</li><li>Pronunciamiento por demoras en tramitaciones</li></ul>
+        </article>
+        <article class="service reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/><circle cx="20" cy="4" r="1.6"/></svg></div>
+          <h3>Juzgado de Policía Local</h3>
+          <p>Defensa y gestiones ante multas e infracciones.</p>
+          <ul class="list"><li>Querella infraccional</li><li>Indemnización por accidentes de tránsito</li><li>Prescripción de multas de tránsito</li><li>Rebaja de multas de tránsito</li><li>Ley del Consumidor</li><li>Ley de Votaciones y Escrutinios</li><li>Ley de Vigilantes Privados</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="asesorias" class="section alt">
+    <div class="wrap">
+      <div class="sectionHead reveal">
+        <div class="eyebrow">Asesorías online</div>
+        <h2>Orientación clara antes de tomar decisiones.</h2>
+        <p>Reuniones por Zoom o Meet con informe y cotización incluidos. Las dudas posteriores las resolvemos por WhatsApp, sin costo adicional.</p>
+      </div>
+      <div class="price reveal">
+        <div class="priceBox"><span>30 minutos</span><strong>$15.000</strong><p>Ideal para consultas puntuales y orientación inicial.</p></div>
+        <div class="priceBox"><span>40 minutos</span><strong>$20.000</strong><p>Revisión de antecedentes y definición de pasos a seguir.</p></div>
+        <div class="priceBox"><span>50 minutos</span><strong>$25.000</strong><p>Análisis más profundo de tu caso con documentos.</p></div>
+        <div class="priceBox hot"><span class="tag">Más elegida</span><span>60 minutos / 1 hora</span><strong>$30.000</strong><p>Revisión completa con informe detallado y cotización de la tramitación.</p></div>
+      </div>
+      <div class="note reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8L12 2z"/></svg><span><strong>Beneficio:</strong> 50% de descuento en la asesoría de 1 hora al contratar la tramitación con nosotros. Atención de lunes a viernes y cupos extraordinarios los sábados.</span></div>
+      <div class="actions" style="margin-top:30px;justify-content:center"><a class="btn dark" href="https://wa.me/56948628818" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 14.1c-.2.1-1.5.7-1.7.8-.2.1-.4.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.5-.6c.1-.2.2-.3.3-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7a13 13 0 0 0 5 4.2c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Agendar por WhatsApp</a><a class="btn" href="mailto:evelynmaldonado.abogada@gmail.com">Enviar correo</a></div>
+    </div>
+  </section>
+
+  <section id="como-trabajamos" class="section">
+    <div class="wrap">
+      <div class="sectionHead reveal">
+        <div class="eyebrow">Cómo trabajamos</div>
+        <h2>Tres pasos simples para empezar.</h2>
+        <p>Un proceso claro y transparente, desde el primer mensaje hasta el cierre de tu caso.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal"><span class="num">01</span><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Agenda por WhatsApp</h3><p>Escríbenos y cuéntanos brevemente tu situación. Coordinamos la asesoría en el horario que más te acomode.</p></article>
+        <article class="step reveal"><span class="num">02</span><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M10 9l6 3-6 3z"/></svg></div><h3>Asesoría online</h3><p>Nos reunimos por Zoom o Meet, analizamos tu caso y te entregamos un informe con alternativas y cotización.</p></article>
+        <article class="step reveal"><span class="num">03</span><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Tramitación y seguimiento</h3><p>Si decides continuar, gestionamos tu caso completo con seguimiento permanente y respuesta a tus dudas.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotras" class="section alt">
+    <div class="wrap aboutGrid">
+      <div class="aboutText">
+        <div class="sectionHead reveal">
+          <div class="eyebrow">Nosotras</div>
+          <h2>Denisse Lermanda & Evelyn Maldonado</h2>
+          <p>Somos un estudio jurídico enfocado en entregar orientación comprensible, acompañamiento cercano y representación comprometida en cada materia que atendemos.</p>
+        </div>
+        <div class="values">
+          <div class="value reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg><div><strong>Cercanía</strong><span>Te atendemos como nos gustaría ser atendidas.</span></div></div>
+          <div class="value reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg><div><strong>Claridad</strong><span>Explicamos cada etapa en un lenguaje simple.</span></div></div>
+          <div class="value reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div><strong>Compromiso</strong><span>Seguimiento real de tu caso en todo momento.</span></div></div>
+          <div class="value reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><div><strong>Eficiencia</strong><span>Gestión ágil y respuestas oportunas.</span></div></div>
+        </div>
+      </div>
+      <div class="aboutCards">
+        <div class="abogada reveal"><div class="avatar">DL</div><div><h3>Denisse Lermanda</h3><span class="rol">Abogada</span><p>Abordamos cada caso con atención a los detalles y foco en proteger lo que más te importa.</p></div></div>
+        <div class="abogada reveal"><div class="avatar">EM</div><div><h3>Evelyn Maldonado</h3><span class="rol">Abogada</span><p>Acompañamos el proceso completo, manteniéndote informado en cada paso y con respuesta a tus dudas.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="wrap">
+      <div class="sectionHead reveal">
+        <div class="eyebrow">Preguntas frecuentes</div>
+        <h2>Resolvemos tus dudas antes de empezar.</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>¿Cómo agendo una asesoría?<span class="plus">+</span></summary><div class="fa"><p>Escríbenos por WhatsApp y coordina el horario que prefieras. Atendemos de lunes a viernes y contamos con cupos extraordinarios los sábados.</p></div></details>
+        <details><summary>¿Qué incluye la asesoría online?<span class="plus">+</span></summary><div class="fa"><p>Una reunión por Zoom o Meet con un informe de tu situación y una cotización de la tramitación. Las dudas posteriores las resolvemos por WhatsApp.</p></div></details>
+        <details><summary>¿Atienden de forma presencial?<span class="plus">+</span></summary><div class="fa"><p>Sí, atendemos en Concepción y Santiago, y realizamos asesorías online para todo Chile y el extranjero.</p></div></details>
+        <details><summary>¿En cuánto tiempo se resuelve mi caso?<span class="plus">+</span></summary><div class="fa"><p>Depende de la materia y del tribunal. Durante la asesoría te entregamos un panorama claro de los plazos estimados y los pasos del proceso.</p></div></details>
+        <details><summary>¿Qué pasa si decido contratar la tramitación?<span class="plus">+</span></summary><div class="fa"><p>Obtienes un 50% de descuento en tu asesoría de 1 hora y asumimos tu representación con seguimiento permanente hasta el cierre del caso.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section alt">
+    <div class="wrap contact reveal">
+      <div class="contactPanel">
+        <div class="eyebrow">Contacto</div>
+        <h2>Hablemos de tu caso.</h2>
+        <p>Cuéntanos brevemente tu situación y coordinemos una asesoría. Respondemos por WhatsApp o correo, de lunes a viernes.</p>
+        <ul class="contactList">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>WhatsApp 1 · <a href="https://wa.me/56932968038" target="_blank" rel="noopener">+56 9 3296 8038</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>WhatsApp 2 · <a href="https://wa.me/56948628818" target="_blank" rel="noopener">+56 9 4862 8818</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>Email · <a href="mailto:evelynmaldonado.abogada@gmail.com">evelynmaldonado.abogada@gmail.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Atención · Concepción — Santiago</li>
+        </ul>
+        <div class="actions" style="margin-top:0"><a class="btn gold" href="https://wa.me/56948628818" target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn" style="border-color:#fff;color:#fff" href="mailto:evelynmaldonado.abogada@gmail.com">Enviar correo</a></div>
+      </div>
+      <div class="contactCard">
+        <img src="assets/logo.png" alt="Logo DLEM">
+        <span class="rule"></span>
+        <p>Tu tranquilidad, nuestra prioridad.</p>
+        <span class="hours">Atención · Concepción — Santiago</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<a class="waFloat" href="https://wa.me/56948628818" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.5-.6c.1-.2.2-.3.3-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7a13 13 0 0 0 5 4.2c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<footer class="footer">
+  <div class="wrap footerin">
+    <span>© DLEM · Denisse Lermanda & Evelyn Maldonado</span>
+    <span>Estudio Jurídico · Concepción — Santiago</span>
+  </div>
+</footer>
+
+<script>
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>{const open=menu.classList.toggle('open');burger.classList.toggle('open',open);burger.setAttribute('aria-expanded',open)});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded','false')}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
